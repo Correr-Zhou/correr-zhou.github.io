@@ -284,7 +284,6 @@ body {
 .publication-card-title a:hover { color: var(--accent); }
 .publication-card-authors { margin-top: 9px; font-size: 12px; line-height: 1.75; color: var(--neutral-500); }
 .publication-card-venue { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--neutral-600); }
-.publication-card-venue + .publication-card-venue { margin-top: 3px; }
 .publication-card-honor { color: var(--impact-color); }
 .publication-card-honor a { text-decoration: underline; text-underline-offset: 3px; }
 .publication-card-description { margin-top: 10px; font-size: 13px; line-height: 1.75; color: var(--neutral-600); }

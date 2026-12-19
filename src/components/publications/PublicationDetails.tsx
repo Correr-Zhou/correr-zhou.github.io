@@ -16,11 +16,8 @@ export default function PublicationDetails({ publication }: { publication: Publi
         /^(?:IEEE\s+)?(?:CVPR|ICLR|AAAI|NeurIPS|TPAMI|ICCV|ECCV)\s+\d{4}(?:\s+(?:Highlight|Oral|Spotlight))?\.\s*/i, '');
 
     return <>
-        {publication.altVenue && <p className="publication-card-venue venue-mark-star" title={publication.altVenue}>
-            <span>{publication.altVenue}</span>
-        </p>}
-        <p className="publication-card-venue venue-mark-star" title={publication.journal || publication.conference}>
-            <span>{venue}{publication.preprint ? '' : ` ${publication.year}`}</span>
+        <p className="publication-card-venue venue-mark-star" title={[publication.altVenue, publication.journal || publication.conference].filter(Boolean).join(', ')}>
+            <span>{publication.altVenue ? `${publication.altVenue}, ` : ''}{venue}{publication.preprint ? '' : ` ${publication.year}`}</span>
             {publication.honor && <span className="publication-card-honor"><InlineMarkdown>{publication.honor}</InlineMarkdown></span>}
         </p>
         <p className="publication-card-description">
