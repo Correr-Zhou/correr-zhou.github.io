@@ -1,6 +1,7 @@
 {
   "scholarUser": "Td_KJgIAAAAJ",
   "publications": {
+    "zhou2026openwam": { "githubRepo": "OpenWAM-Official/OpenWAM" },
     "zhou2026omnishow": { "githubRepo": "Correr-Zhou/OmniShow" },
     "liu2026hifiinpaint": { "githubRepo": "Correr-Zhou/HiFi-Inpaint" },
     "zhou2026identitystory": { "githubRepo": "Correr-Zhou/IdentityStory" },

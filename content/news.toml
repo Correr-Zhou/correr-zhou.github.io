@@ -1,5 +1,9 @@
 [[news]]
 date = "2026-12"
+content = "[OpenWAM](https://openwam-official.github.io/) and [TCR](https://dagroup-pku.github.io/Temporal-Context-Routing.github.io/) are accepted by ICLR 2027."
+
+[[news]]
+date = "2026-12"
 content = "[StereoPilot](https://hit-perfect.github.io/StereoPilot/) and [ApoAvatar](https://correr-zhou.github.io/) are accepted by AAAI 2027."
 
 [[news]]
