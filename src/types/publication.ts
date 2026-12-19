@@ -54,6 +54,8 @@ export interface Publication {
   impact?: string;
   honor?: string;
   badge?: string;
+  /** Extra venue shown on its own line above the main one (e.g. a main conference over a workshop). */
+  altVenue?: string;
   preprint?: boolean;
   alias?: string;
 }

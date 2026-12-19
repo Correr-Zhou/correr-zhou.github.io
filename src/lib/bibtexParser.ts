@@ -94,6 +94,7 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       impact: tags.impact,
       honor: tags.honor,
       badge: tags.badge?.replace(/[{}]/g, '').trim(),
+      altVenue: tags.altvenue?.replace(/[{}]/g, '').trim(),
       preprint: tags.preprint === 'true' || tags.preprint === 'yes',
       alias: tags.alias,
       selectedOrder: tags.selectedorder ? Number(tags.selectedorder) : undefined,
@@ -101,7 +102,7 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       preview,
 
       // Store original BibTeX (excluding custom fields)
-      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'pdfurl', 'pdf', 'video', 'impact', 'honor', 'badge', 'preprint', 'alias', 'selectedorder', 'poster', 'slides', 'slide', 'talk']),
+      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'pdfurl', 'pdf', 'video', 'impact', 'honor', 'badge', 'altvenue', 'preprint', 'alias', 'selectedorder', 'poster', 'slides', 'slide', 'talk']),
     };
 
     // Clean up undefined fields
